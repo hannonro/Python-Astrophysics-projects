@@ -1,0 +1,7 @@
+C:\Users\ronan\Jupyter_Notebook\Comp_Lab\Maguire_Labs\Data\SN_lightcurves\sn1997bp_UBVRI.dat
+C:\Users\ronan\Jupyter_Notebook\Comp_Lab\Maguire_Labs\Data\SN_lightcurves\sn1997E_UBVRI.dat
+C:\Users\ronan\Jupyter_Notebook\Comp_Lab\Maguire_Labs\Data\SN_lightcurves\sn1998es_UBVRI.dat
+C:\Users\ronan\Jupyter_Notebook\Comp_Lab\Maguire_Labs\Data\SN_lightcurves\sn1999aa_UBVRI.dat
+C:\Users\ronan\Jupyter_Notebook\Comp_Lab\Maguire_Labs\Data\SN_lightcurves\sn1999dq_UBVRI.dat
+C:\Users\ronan\Jupyter_Notebook\Comp_Lab\Maguire_Labs\Data\SN_lightcurves\sn2000cn_UBVRI.dat
+C:\Users\ronan\Jupyter_Notebook\Comp_Lab\Maguire_Labs\Data\SN_lightcurves\sn2000dk_UBVRI.dat

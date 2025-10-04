@@ -1,0 +1,8 @@
+Paths
+C:\Users\ronan\Jupyter_Notebook\Comp_Lab\Maguire_Labs\Data\SN_spectra\sn1997bp_spec.ascii
+C:\Users\ronan\Jupyter_Notebook\Comp_Lab\Maguire_Labs\Data\SN_spectra\sn1997E_spec.ascii
+C:\Users\ronan\Jupyter_Notebook\Comp_Lab\Maguire_Labs\Data\SN_spectra\sn1998es_spec.ascii
+C:\Users\ronan\Jupyter_Notebook\Comp_Lab\Maguire_Labs\Data\SN_spectra\sn1999aa_spec.ascii
+C:\Users\ronan\Jupyter_Notebook\Comp_Lab\Maguire_Labs\Data\SN_spectra\sn1999dq_spec.ascii
+C:\Users\ronan\Jupyter_Notebook\Comp_Lab\Maguire_Labs\Data\SN_spectra\sn2000cn_spec.ascii
+C:\Users\ronan\Jupyter_Notebook\Comp_Lab\Maguire_Labs\Data\SN_spectra\sn2000dk_spec.ascii
